@@ -1,2 +1,1 @@
-# NetProg
-TiMP: daytime and echo clients
+Рогов Руслан 25ПИ1
